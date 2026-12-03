@@ -20,7 +20,7 @@ The goal is to give teams a repeatable, auditable way to answer:
 
 - See the core implementation in [`notebooks/databricks_schema_migration_validator.py`](notebooks/databricks_schema_migration_validator.py)
 - and the interactive GUI in [`notebooks/databricks_schema_migration_validator_gui.py`](notebooks/databricks_schema_migration_validator_gui.py).
-- 
+  
 - [Overview](#overview)
 - [Core Capabilities](#core-capabilities)  
   - [Tier 0: Scope & Inventory](#tier-0-scope--inventory)  
