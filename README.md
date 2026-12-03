@@ -146,27 +146,6 @@ At a high level:
    - Loads and compares full JSON snapshots (single or dual run comparison)
 
 ---
-
-## Repository Layout
-
-A recommended layout for this repo:
-
-```text
-notebooks/
-  databricks_schema_migration_validator.py       # Core extraction engine
-  databricks_schema_migration_validator_gui.py   # Interactive orchestration & comparison GUI
-  examples/
-    sample_config.json                           # Example config_json payloads
-
-config/
-  default_config.json                            # Mirrors DEFAULT_CONFIG in the engine
-  presets/
-    dry_run_fast_ddl.json                        # Tier 0–1 only, no data reads
-    balanced_sample_profile.json                 # Sample mode, core Tier 2 checks
-    full_parity_sha256.json                      # Full scan + Tier 3 hashing
-
-docs/
-  architecture.md                                # Extended architecture and internal docs
   usage-guide.md                                 # Step‑by‑step usage from scratch
   faq.md                                         # Common pitfalls & answers
 
