@@ -152,34 +152,6 @@ At a high level:
 
 ---
 
-## Repository Layout
-
-Suggested structure (no `config/` folder):
-
-- `notebooks/`  
-  - `databricks_schema_migration_validator.py`  
-    Core extraction and persistence engine.  
-  - `databricks_schema_migration_validator_gui.py`  
-    Interactive GUI for driving runs and performing comparisons.  
-  - `examples/` (optional)  
-    Example JSON configs or sample outputs, if you choose to add them.
-
-- `docs/` (optional but recommended)  
-  - `architecture.md` – deeper design and implementation notes  
-  - `usage-guide.md` – detailed, step‑by‑step instructions  
-  - `faq.md` – common issues and resolutions  
-
-- `README.md`  
-  This file.
-
-- `LICENSE`  
-  License text (MIT, Apache‑2.0, or your choice).
-
-- `.gitignore`  
-  Git ignore rules for Python cache, local tooling, etc.
-
----
-
 ## Prerequisites
 
 - Databricks workspace (with Hive Metastore and/or Unity Catalog)
@@ -436,4 +408,3 @@ If you prefer direct execution (e.g. via Databricks Workflows):
 ## License
 
 This project is licensed under the terms specified in the `LICENSE` file  
-(for example, MIT or Apache‑2.0, depending on what you choose).
